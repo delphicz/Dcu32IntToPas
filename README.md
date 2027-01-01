@@ -7,7 +7,7 @@
 > 1. **Building this tool** requires the `I64` define, with overflow and range checking off. The `.dproj` sets all of this; if you call `dcc32` directly, pass `-DI64 -$Q- -$R-` yourself. See [section 2](#2-building-the-tool).
 > 2. **Compiling your reconstructed unit** requires the same switches as the original (`$O`, `$W`, `$D`, `$L`, `$Y`, `$Q`, `$R` and others). With a wrong switch even perfectly correct source will not match. See [section 5](#5-finding-the-compiler-options).
 
-**This is not a decompiler.** The tool prints a listing: declarations, disassembled code, and whatever metadata the compiler left behind. The source is reconstructed by writing a candidate unit, compiling it with the same compiler and comparing the result with the original:
+**This is not a decompiler.** The tool prints a listing: declarations, disassembled code, and whatever metadata the compiler left behind. **The source is reconstructed by writing a candidate unit, compiling it with the same compiler and comparing the result with the original**:
 
 ```
  original.dcu --> Dcu32Int --> original.int ----+

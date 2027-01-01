@@ -1,4 +1,4 @@
-# Dcu32Int: rebuilding a `.pas` from a `.dcu`
+# Dcu32IntToPas: rebuilding a `.pas` from a `.dcu` (with AI help)
 
 **This repository is only a thin console wrapper around that library**, plus a few Python scripts and a guide to reconstructing lost Delphi source code from a `.dcu`, with or without an AI assistant with help of  **DCU32INT** by Alexei Hmelnov - the classic Delphi library for parsing `.dcu` files. Its up-to-date version, which supports current Delphi releases, is maintained in [CnWizards](https://github.com/cnpack/cnwizards) as `DCU32_110`.  The library itself is not included.
 

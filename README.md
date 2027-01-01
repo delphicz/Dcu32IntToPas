@@ -29,7 +29,7 @@ With this workflow, whole units compiled with Delphi 12 (Win64) and Delphi 13 (W
 |---|---|
 | `Dcu32Int.dpr`, `.dproj`, `.res` | This repository. |
 | `tools\*.py` | This repository; see [section 8](#8-helper-scripts). Python 3, standard library only. |
-| `DCU32_110` sources | **Not included here.** Take them from the [CnWizards](https://github.com/cnpack/cnwizards) source tree: find the directory named `DCU32_110`. The older `DCU32` directory is a different version and will not work with this project. |
+| `DCU32_110` sources | **Not included here.** Take them from the [CnWizards](https://github.com/cnpack/cnwizards) source tree: find the directory named `DCU32_110`. The older `DCU32` directory is a different version and will not work with this project. - https://github.com/cnpack/cnwizards/tree/master/Source/ThirdParty/DCU32_110 |
 | Delphi to build the tool | Built with Delphi 13 Florence; Delphi 12 Athens works too. This can be a different version from the one that compiled your `.dcu`. |
 | **The exact compiler that produced the original `.dcu`** | Same major version and, ideally, the same update. Without it you can still read listings, but you cannot verify anything. |
 | The units the original used | Third-party libraries in the same version, as source or `.dcu`. |
